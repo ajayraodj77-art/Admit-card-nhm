@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Login</title>
+</head>
+<body>
+
+<h2>Student Login</h2>
+
+<input id="user" placeholder="User ID"><br><br>
+<input id="pass" type="password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login(){
+  if(user.value=="student1" && pass.value=="1234"){
+    location.href="dashboard.html";
+  } else {
+    alert("Wrong User ID or Password");
+  }
+}
+</script>
+
+</body>
+</html>
